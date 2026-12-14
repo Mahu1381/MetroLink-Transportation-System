@@ -1,0 +1,42 @@
+PASS: Fresh system is empty
+PASS: Automatic unique passenger IDs
+PASS: Duplicate email is rejected case-insensitively
+PASS: Invalid email rejected
+PASS: Invalid phone rejected
+PASS: Incomplete student profile rejected
+PASS: Non-student cannot buy student pass
+PASS: Past application start rejected
+PASS: Too-distant application start rejected
+PASS: Correct subclasses created polymorphically
+PASS: Monthly validity inclusive 30 days
+PASS: Student validity inclusive 90 days
+PASS: Last valid day counts as active
+PASS: Expiration starts next day
+PASS: Duplicate active pass prevented
+PASS: Overlapping different pass types prevented
+PASS: Adjacent future pass allowed
+PASS: Upcoming pass cannot be renewed yet
+PASS: Early renewal cannot overlap existing future pass
+PASS: Early renewal preserves remaining days and adds 90 days
+PASS: Applications and renewal history with correct fares
+PASS: Passenger-level history and pass index
+PASS: Passenger relationship updated across passes
+PASS: Student eligibility rechecked at renewal
+PASS: Passenger search by name and prefixed ID
+PASS: All records restored from disk
+PASS: Delimited text round-trips safely
+PASS: Expired filter recomputes using current date
+PASS: Expired renewal starts today, not old expiry
+PASS: Original history preserved after expired renewal
+PASS: ID sequence resumes after restart
+PASS: Pass sequence resumes after restart
+PASS: History sequence resumes after restart
+PASS: Unknown pass handled
+PASS: Unknown passenger handled
+PASS: Collection access is read-only
+PASS: Failed write does not change in-memory state
+PASS: Corrupt data fails safely without overwriting original
+
+ALL 38 CHECKS PASSED
+
+Additional verification: JDK 21 compilation succeeded for the core, Swing GUI and console. Packaged JAR console workflow: registration, application, validity, renewal and history succeeded. Swing desktop window launched under Xvfb. JavaFX SDK unavailable; JavaFX source has not been compiled or runtime-tested. Windows batch scripts and Eclipse import have not been executed in this Linux environment.
